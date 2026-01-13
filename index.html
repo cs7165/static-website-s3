@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My S3 Static Website</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background: #f4f6f8;
+        color: #333;
+        scroll-behavior: smooth;
+    }
+
+    header {
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        color: white;
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+    }
+
+    header p {
+        font-size: 1.2rem;
+        opacity: 0.9;
+    }
+
+    .btn {
+        margin-top: 20px;
+        padding: 12px 25px;
+        background: #ff9800;
+        border: none;
+        border-radius: 25px;
+        color: white;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #e68900;
+        transform: scale(1.05);
+    }
+
+    section {
+        padding: 50px 20px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    section h2 {
+        margin-bottom: 20px;
+        font-size: 2rem;
+        color: #2a5298;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+    }
+
+    img {
+        width: 100%;
+        max-width: 600px;
+        border-radius: 15px;
+        margin-top: 15px;
+        transition: 0.4s;
+    }
+
+    img:hover {
+        transform: scale(1.05);
+    }
+
+    footer {
+        background: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+        header h1 {
+            font-size: 2.2rem;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🚀 Welcome to My Static Website</h1>
+    <p>Fast • Secure • Hosted on Amazon S3</p>
+    <p>Sanchit show me your bho face</p>
+    <button class="btn" onclick="scrollToSection()">Explore More</button>
+</header>
+
+<section id="banner">
+    <div class="card">
+        <h2>🌟 Banner</h2>
+        <p>This website is deployed using Amazon S3 static hosting.</p>
+        <img src="images/banner.jpg" alt="Banner Image">
+    </div>
+</section>
+
+<section>
+    <div class="card">
+        <h2>⚙️ Our Services</h2>
+        <p>We build cloud-ready, scalable, and high-performance solutions.</p>
+        <img src="images/service.jpg" alt="Service Image">
+    </div>
+</section>
+
+<section>
+    <div class="card">
+        <h2>👨‍💻 About Us</h2>
+        <p>Passionate about DevOps, Cloud, and Automation.</p>
+        <img src="images/about.jpg" alt="About Image">
+    </div>
+</section>
+
+<footer>
+    <p>© <span id="year"></span> My Static Website | Hosted on AWS S3</p>
+</footer>
+
+<script>
+    // Scroll button action
+    function scrollToSection() {
+        document.getElementById("banner").scrollIntoView({ behavior: "smooth" });
+    }
+
+    // Dynamic year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Welcome alert
+    setTimeout(() => {
+        console.log("Welcome to your S3 hosted website 🚀");
+    }, 1000);
+</script>
+
+</body>
+</html>
